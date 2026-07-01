@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a5099b86e13e3748866c954a76e8ac7, type: 3}
+  m_Name: 04_Mars
+  m_EditorClassIdentifier: Assembly-CSharp::SolarSystem.Data.PlanetData
+  planetName: Mars
+  description: Planet keempat dari Matahari yang sering dijuluki Planet Merah.
+  distanceFromSun: 228 Juta Km (1,52 SA)
+  diameter: 6.779 Km
+  moonsCount: 2
+  funFacts:
+  - Tampak berwarna kemerahan karena tanahnya kaya akan kandungan karat besi oksida.
+  - Memiliki gunung berapi terbesar di Tata Surya bernama Olympus Mons, yang tingginya
+    tiga kali lipat Gunung Everest.
+  - Memiliki ngarai raksasa bernama Valles Marineris yang membentang sepanjang benua.
+  - Memiliki dua satelit alami berukuran kecil bernama Phobos dan Deimos.
+  planetSprite: {fileID: 4606306687636866995, guid: 74de045e05f0b8e43830a564a831a590, type: 3}
+  narrationClip: {fileID: 0}

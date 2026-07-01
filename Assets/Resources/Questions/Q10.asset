@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7475c77852cfe4544b4603ff936421eb, type: 3}
+  m_Name: Q10
+  m_EditorClassIdentifier: Assembly-CSharp::SolarSystem.Data.QuestionData
+  questionText: Meskipun tidak paling dekat dengan Matahari, planet manakah yang
+    paling panas karena efek rumah kaca?
+  questionSprite: {fileID: 0}
+  options:
+  - Merkurius
+  - Venus
+  - Bumi
+  - Mars
+  optionSprites:
+  - {fileID: -2172659100735377755, guid: 53f9b2067759b0d4394aebbbdf8c30f1, type: 3}
+  - {fileID: 3454283575581372099, guid: 59987a7a67fbfd04f96227fe822f167a, type: 3}
+  - {fileID: -5724437313707368506, guid: c45e8db8b766f334dbd603cd448e796f, type: 3}
+  - {fileID: -5064750091611318012, guid: 096bd57bbc218e64c9e6202dcf7749cc, type: 3}
+  correctOptionIndex: 1
+  isImageSelection: 1

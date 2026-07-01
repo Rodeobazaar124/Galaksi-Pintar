@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7475c77852cfe4544b4603ff936421eb, type: 3}
+  m_Name: Q04
+  m_EditorClassIdentifier: Assembly-CSharp::SolarSystem.Data.QuestionData
+  questionText: Mengapa permukaan planet Mars tampak berwarna merah kemerahan?
+  questionSprite: {fileID: 0}
+  options:
+  - Karena tertutup gas metana
+  - Karena sangat dekat dengan matahari
+  - Karena tanahnya banyak mengandung karat besi oksida
+  - Karena memiliki banyak gunung berapi aktif
+  optionSprites: []
+  correctOptionIndex: 2
+  isImageSelection: 0

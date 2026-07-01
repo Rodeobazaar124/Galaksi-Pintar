@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a5099b86e13e3748866c954a76e8ac7, type: 3}
+  m_Name: 08_Neptunus
+  m_EditorClassIdentifier: Assembly-CSharp::SolarSystem.Data.PlanetData
+  planetName: Neptunus
+  description: Planet kedelapan dan paling jauh dari Matahari di Tata Surya kita.
+  distanceFromSun: 4.500 Juta Km (30,1 SA)
+  diameter: 49.244 Km
+  moonsCount: 14
+  funFacts:
+  - Planet terjauh dari Matahari, membutuhkan 165 tahun Bumi untuk melakukan satu
+    kali revolusi.
+  - Memiliki kecepatan angin badai paling dahsyat di Tata Surya, mencapai 2.100 km/jam.
+  - Dijuluki 'kembaran Uranus' karena ukuran, struktur, dan komposisi gasnya yang
+    sangat mirip.
+  - Memiliki satelit alami besar bernama Triton yang mengorbit secara retrograd (berlawanan
+    arah rotasi planet).
+  planetSprite: {fileID: 5648737745303993103, guid: 495cf221b818aad47ac0c791a5fb8757, type: 3}
+  narrationClip: {fileID: 0}

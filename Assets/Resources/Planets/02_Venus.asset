@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a5099b86e13e3748866c954a76e8ac7, type: 3}
+  m_Name: 02_Venus
+  m_EditorClassIdentifier: Assembly-CSharp::SolarSystem.Data.PlanetData
+  planetName: Venus
+  description: Planet kedua dari Matahari yang merupakan benda langit paling terang
+    setelah Bulan.
+  distanceFromSun: 108 Juta Km (0,72 SA)
+  diameter: 12.104 Km
+  moonsCount: 0
+  funFacts:
+  - "Planet paling panas di Tata Surya kita dengan suhu permukaan stabil 460\xB0C
+    akibat efek rumah kaca yang tebal."
+  - Dikenal sebagai 'Bintang Kejora' atau 'Bintang Fajar' karena tampak berkilau
+    sangat terang di langit subuh atau magrib.
+  - Arah rotasinya terbalik (searah jarum jam), berbeda dengan hampir semua planet
+    lain.
+  - Satu hari di Venus lebih lama daripada satu tahunnya mengorbit Matahari.
+  planetSprite: {fileID: -3657848731348118416, guid: 783e0c78055cb6d4f9da3f536b386fc9, type: 3}
+  narrationClip: {fileID: 0}
